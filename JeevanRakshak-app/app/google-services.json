@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "150665681535",
+    "project_id": "jeevanrakshak-iot",
+    "storage_bucket": "jeevanrakshak-iot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150665681535:android:c8493b64425bb436ec3d4a",
+        "android_client_info": {
+          "package_name": "com.iot.jeevanrakshak"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "150665681535-rgleah714llceq7epgrikdcl2uni0oj1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXjlBeXk_IX1Olu0NAG-X8v1UxD5gtgEI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "150665681535-rgleah714llceq7epgrikdcl2uni0oj1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
